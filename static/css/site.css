@@ -2507,3 +2507,14 @@ a.n-item:hover, .n-item:has(a:hover) { background: rgba(var(--fg-rgb), .04); }
   .btn:active, .t-card:hover, .passport-card:hover { transform: none; }
   .js-rise .meter::after { width: var(--w); }
 }
+
+.footer__bottom { align-items: center; padding-inline-end: 4.5rem; }
+.footer__credit { display: contents; }
+.footer__team { order: 0; }
+.footer__bottom > a { order: 1; }
+.footer__copy { order: 2; }
+@media (max-width: 760px) {
+  .footer__bottom { flex-direction: column; justify-content: center; text-align: center; gap: .9rem; padding-inline-end: 0; }
+}
+.footer__credit b { color: var(--text); font-weight: 500; }
+.footer__team i { font-style: normal; }
