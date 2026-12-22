@@ -37,10 +37,7 @@
     </div>
   </div>
   <div class="container footer__bottom">
-    <div class="footer__credit" dir="ltr">
-      <span class="footer__copy">© {% now "Y" %} <b>Taqseema</b> · All rights reserved</span>
-      <span class="footer__team">Developed by <b>Morad Alshehri</b> <i>&amp;</i> <b>Mustafa Alali</b></span>
-    </div>
+    <span>© {% now "Y" %} تقسيمة</span>
     {% if user.is_authenticated %}<a href="{% url 'accounts:appearance' %}">ثيمات أكثر للموقع</a>{% endif %}
     <a href="{% url 'credits' %}">حقوق الصور والفيديو</a>
   </div>
